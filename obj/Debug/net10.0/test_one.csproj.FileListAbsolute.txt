@@ -1,0 +1,14 @@
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\bin\Debug\net10.0\test_one.exe
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\bin\Debug\net10.0\test_one.deps.json
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\bin\Debug\net10.0\test_one.runtimeconfig.json
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\bin\Debug\net10.0\test_one.dll
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\bin\Debug\net10.0\test_one.pdb
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\test_one.GeneratedMSBuildEditorConfig.editorconfig
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\test_one.AssemblyInfoInputs.cache
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\test_one.AssemblyInfo.cs
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\test_one.csproj.CoreCompileInputs.cache
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\test_one.dll
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\refint\test_one.dll
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\test_one.pdb
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\test_one.genruntimeconfig.cache
+D:\marwan folder\ASP.Net\projects\test_projects\test_one\obj\Debug\net10.0\ref\test_one.dll
